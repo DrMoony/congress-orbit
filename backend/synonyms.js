@@ -53,6 +53,7 @@ export const SYNONYM_GROUPS = [
   ['COPD', '만성폐쇄성폐질환', 'chronic obstructive pulmonary disease'],
   ['천식', 'asthma', '기관지천식'],
   ['폐섬유화', 'pulmonary fibrosis', 'IPF', '특발성폐섬유증', 'interstitial lung disease', 'ILD'],
+  ['PAH', '폐동맥고혈압', 'pulmonary arterial hypertension', '폐고혈압', 'pulmonary hypertension', 'PH'],
 
   // 류마티스
   ['류마티스관절염', 'RA', 'rheumatoid arthritis', '류마티스'],

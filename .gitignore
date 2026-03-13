@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Database (download from GitHub Releases)
+backend/congress.db
+backend/congress.db-shm
+backend/congress.db-wal
+
+# Scraped data (too large for git, available in Releases)
+backend/scrapers/data/
+
+# Build output
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local

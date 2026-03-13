@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sc-teal: #00857C;
+  --color-sc-teal-dark: #007A73;
+  --color-sc-teal-light: #00A89D;
+  --color-sc-bg: #0a0e14;
+  --color-sc-panel: #111820;
+  --color-sc-panel-light: #1a2332;
+  --color-sc-border: #1e3a4a;
+  --color-sc-border-glow: #00857C;
+  --color-sc-text: #c8d6e5;
+  --color-sc-text-dim: #6b8299;
+  --color-sc-text-bright: #e8f0f8;
+  --color-sc-accent: #00d4aa;
+  --color-sc-gold: #f5a623;
+  --color-sc-red: #e74c3c;
+}
+
+body {
+  font-family: 'Consolas', 'Courier New', monospace;
+  background-color: #0a0e14;
+  color: #c8d6e5;
+}
+
+/* SC1 panel border effect */
+.sc-panel {
+  background: linear-gradient(135deg, #111820 0%, #0f1923 100%);
+  border: 1px solid #1e3a4a;
+  box-shadow: inset 0 1px 0 rgba(0,133,124,0.1), 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.sc-panel:hover {
+  border-color: #00857C;
+  box-shadow: inset 0 1px 0 rgba(0,133,124,0.2), 0 2px 12px rgba(0,133,124,0.15);
+}
+
+/* Glow text */
+.sc-glow {
+  text-shadow: 0 0 10px rgba(0,133,124,0.5), 0 0 20px rgba(0,133,124,0.2);
+}
+
+/* SC1 button style */
+.sc-btn {
+  background: linear-gradient(180deg, #1a3040 0%, #0f1f2e 100%);
+  border: 1px solid #2a4a5a;
+  color: #c8d6e5;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+}
+
+.sc-btn:hover {
+  background: linear-gradient(180deg, #1e3a4a 0%, #15293a 100%);
+  border-color: #00857C;
+  color: #00d4aa;
+  box-shadow: 0 0 8px rgba(0,133,124,0.3);
+}
+
+.sc-btn-active {
+  background: linear-gradient(180deg, #00857C 0%, #006b64 100%);
+  border-color: #00a89d;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(0,133,124,0.4);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0e14; }
+::-webkit-scrollbar-thumb { background: #1e3a4a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #00857C; }
+
+/* Tag styles */
+.sc-tag {
+  background: rgba(0,133,124,0.15);
+  border: 1px solid rgba(0,133,124,0.3);
+  color: #00d4aa;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 2px;
+}
+
+.sc-tag-gold {
+  background: rgba(245,166,35,0.15);
+  border: 1px solid rgba(245,166,35,0.3);
+  color: #f5a623;
+}
+
+.sc-tag-green {
+  background: rgba(0,212,170,0.15);
+  border: 1px solid rgba(0,212,170,0.3);
+  color: #00d4aa;
+}

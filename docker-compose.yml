@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  congress-app:
+    build: .
+    container_name: congress-analysis
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    volumes:
+      # Persist DB and scraped data across container restarts
+      - ./data:/app/backend/congress.db.d
+      - ./scraped-data:/app/backend/scrapers/data
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - TZ=Asia/Seoul
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/api/stats/overview"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
